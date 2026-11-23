@@ -1,6 +1,6 @@
 Package: SPICEY
 Title: Calculates cell type specificity from single cell data
-Version: 1.4.0
+Version: 1.5.0
 Authors@R: c(
     person(given = "Georgina",
            family = "Fuentes-Páez",
